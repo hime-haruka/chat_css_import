@@ -809,3 +809,11 @@ p {
 .chat_box.image .val {
     animation: text-enter .42s ease-out .44s both;
 }
+
+.chat_box .inner_box p,
+.chat_box .inner_box .text,
+.chat_box.image .nick,
+.chat_box.image .msg,
+.chat_box.image .val {
+    animation: none !important;
+}
