@@ -190,7 +190,7 @@ p {
     --tsh: -0.05em -0.05em 0em #ffffff, -0.05em -0.025em 0em #ffffff, -0.05em 0em 0em #ffffff, -0.05em 0.025em 0em #ffffff, -0.05em 0.05em 0em #ffffff, -0.025em -0.05em 0em #ffffff, -0.025em -0.025em 0em #ffffff, -0.025em 0em 0em #ffffff, -0.025em 0.025em 0em #ffffff, -0.025em 0.05em 0em #ffffff, 0em -0.05em 0em #ffffff, 0em -0.025em 0em #ffffff, 0em 0em 0em #ffffff, 0em 0.025em 0em #ffffff, 0em 0.05em 0em #ffffff, 0.025em -0.05em 0em #ffffff, 0.025em -0.025em 0em #ffffff, 0.025em 0em 0.025em #ffffff, 0.025em 0.025em 0.025em #ffffff, 0.025em 0.05em 0.025em #ffffff, 0.05em -0.05em 0em #ffffff, 0.05em -0.025em 0em #ffffff, 0.05em 0em 0.05em #ffffff, 0.05em 0.025em 0.05em #ffffff, 0.05em 0.05em 0.05em #ffffff;
 }
 
-.chat_box.chat:not(.streamer):not(.subscribe) {
+.chat_box.chat:not(.streamer) {
     --fan: url(https://hime-haruka.github.io/syura_css_svg_import/myamya/fan.png);
     --pattern: url(https://hime-haruka.github.io/syura_css_svg_import/myamya/n-pattern.png);
     --border: 2px solid #6983b2;
